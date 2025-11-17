@@ -6,3 +6,4 @@ langchain-core
 langchain-openai
 langchain-community
 groq
+langchain_groq
